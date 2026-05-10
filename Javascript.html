@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JavaScript & Web Security - TechSec Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="Articles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>JavaScript in Modern Web Security</h1>
+    </header>
+
+    <main>
+        <section class="container">
+            <article class="card">
+                <img class="hero-image" src="Javascript.png" alt="JavaScript Web Security" />
+
+                <h2>JavaScript & the <span style="background-color: #d0ffd0; padding: 0 6px;">Web Application Layer</span></h2>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            JavaScript is the backbone of dynamic web applications — running on virtually every modern website.
+          </span> Its flexibility and client-side execution make it powerful, but also a common vector for web-based attacks if not handled securely.
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Where JavaScript is Used</h3>
+                <ul>
+                    <li><strong>Front-End Frameworks:</strong> React, Vue.js, Angular power interactive user interfaces.</li> <br>
+                    <li><strong>Back-End (Node.js):</strong> Full-stack development using JavaScript on both client and server sides.</li> <br>
+                    <li><strong>Browser Extensions:</strong> Built using JavaScript APIs for automation and productivity tools.</li> <br>
+                    <li><strong>Real-Time Apps:</strong> Chat apps, stock tickers, dashboards via WebSockets and event-driven logic.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Common Security Risks in JavaScript</h3>
+                <ul>
+                    <li><strong>XSS (Cross-Site Scripting):</strong> Malicious scripts injected into trusted websites.</li> <br>
+                    <li><strong>DOM-based attacks:</strong> Manipulating the Document Object Model to execute unauthorized scripts.</li> <br>
+                    <li><strong>Insecure API calls:</strong> Unvalidated input or token leakage in frontend JavaScript apps.</li> <br>
+                    <li><strong>Third-party dependencies:</strong> Vulnerable libraries or supply chain attacks via npm packages.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Best Practices for Secure JavaScript</h3>
+                <ul>
+                    <li><strong>Input Sanitization:</strong> Always escape and validate input before rendering to the DOM.</li> <br>
+                    <li><strong>Content Security Policy (CSP):</strong> Prevent inline script execution and limit sources.</li> <br>
+                    <li><strong>Token Storage:</strong> Avoid storing sensitive tokens in `localStorage` — prefer `HttpOnly` cookies.</li> <br>
+                    <li><strong>Dependency Scanning:</strong> Use tools like `npm audit`, Snyk, or OWASP Dependency-Check.</li>
+                </ul>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            JavaScript security is essential for developers building modern apps — from single-page front-ends to full-stack cloud services.
+          </span>
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Learn More</h3>
+                <ul>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">MDN Web Docs – JavaScript</a></li>
+                    <li><a href="https://owasp.org/www-community/attacks/xss/" target="_blank" rel="noopener">OWASP – XSS Attack Guide</a></li>
+                    <li><a href="https://cheatsheetseries.owasp.org/" target="_blank" rel="noopener">OWASP Cheat Sheets – JavaScript Security</a></li>
+                    <li><a href="https://snyk.io/" target="_blank" rel="noopener">Snyk – JavaScript Dependency Scanning</a></li>
+                    <li><a href="https://www.javascript.com/" target="_blank" rel="noopener">JavaScript.com – Official Resources</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <div style="text-align:center; margin-top: 2rem;">
+            <a href="index.html" style="color: var(--royal); text-decoration: none;">← Back to Articles</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 - TechSec Portal. All rights reserved.
+    </footer>
+</body>
+
+</html>

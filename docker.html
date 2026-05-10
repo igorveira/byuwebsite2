@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Docker & Container Security - TechSec Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="Articles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Docker & Container Security Essentials</h1>
+    </header>
+
+    <main>
+        <section class="container">
+            <article class="card">
+                <img class="hero-image" src="docker1.png" alt="Docker Security Overview" />
+
+                <h2>Why <span style="background-color: #d0ffd0; padding: 0 6px;">Docker</span> is Everywhere — And Needs to Be Secure</h2>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            Docker is a platform for developing, shipping, and running applications in lightweight, isolated containers.
+          </span> Containers bring speed and flexibility — but also introduce new attack surfaces when not secured properly.
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Common Security Risks with Docker</h3>
+                <ul>
+                    <li><strong>Insecure Images:</strong> Containers built from untrusted or outdated base images can include vulnerabilities.</li> <br>
+                    <li><strong>Privilege Escalation:</strong> Containers running as root can escape to the host system if misconfigured.</li> <br>
+                    <li><strong>Misconfigured Networks:</strong> Open ports and bridge networks can expose containers to external threats.</li> <br>
+                    <li><strong>Secrets Exposure:</strong> Hardcoded API keys or credentials inside Dockerfiles or images.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Best Practices for Docker Security</h3>
+                <ul>
+                    <li><strong>Use Minimal Base Images:</strong> Prefer distroless or Alpine images to reduce the attack surface.</li> <br>
+                    <li><strong>Scan Images:</strong> Use tools like <code>Trivy</code>, <code>Docker Scout</code>, or <code>Clair</code> to detect vulnerabilities before deployment.</li> <br>
+                    <li><strong>Run as Non-Root:</strong> Always define a non-root user inside Dockerfiles using the <code>USER</code> directive.</li> <br>
+                    <li><strong>Limit Capabilities:</strong> Use <code>--cap-drop</code> and <code>--read-only</code> flags to minimize container privileges.</li> <br>
+                    <li><strong>Isolate Containers:</strong> Use user namespaces and avoid sharing host volumes unnecessarily.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Security Tools for Docker Environments</h3>
+                <ul>
+                    <li><strong>Docker Scout / Slim.ai:</strong> Visualize and analyze image vulnerabilities.</li> <br>
+                    <li><strong>Aqua Security & Sysdig:</strong> Real-time runtime security for containerized environments.</li> <br>
+                    <li><strong>Falco:</strong> Detect container breaches or malicious behavior in real time.</li> <br>
+                    <li><strong>Kubernetes Pod Security Policies:</strong> Apply strict controls when Docker is used in orchestration.</li>
+                </ul>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            Docker enables scalable, consistent deployments — but to be production-ready, containers must be built and run with security in mind.
+          </span>
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Learn More</h3>
+                <ul>
+                    <li><a href="https://docs.docker.com/security/" target="_blank" rel="noopener">Official Docker Security Docs</a></li>
+                    <li><a href="https://github.com/aquasecurity/trivy" target="_blank" rel="noopener">Trivy – Vulnerability Scanner</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=8fi7uSYlOdc" target="_blank" rel="noopener">Docker Security Deep Dive – Bret Fisher</a></li>
+                    <li><a href="https://snyk.io/learn/docker-security/" target="_blank" rel="noopener">Snyk – Docker Security Fundamentals</a></li>
+                    <li><a href="https://owasp.org/www-project-docker-top-10/" target="_blank" rel="noopener">OWASP Docker Top 10 Risks</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <div style="text-align:center; margin-top: 2rem;">
+            <a href="index.html" style="color: var(--royal); text-decoration: none;">← Back to Articles</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 - TechSec Portal. All rights reserved.
+    </footer>
+</body>
+
+</html>

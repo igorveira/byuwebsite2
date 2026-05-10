@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Linux Hardening - TechSec Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="Articles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Linux Hardening</h1>
+    </header>
+
+    <main>
+        <section class="container">
+            <article class="card">
+                <img class="hero-image" src="linuxhardening.png" alt="Linux Hardening Illustration" />
+
+                <h2>What is <span style="background-color: #d0ffd0; padding: 0 6px;">Linux Hardening?</span></h2>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+                        Linux hardening refers to the process of securing a Linux system by reducing its surface of vulnerability.
+                    </span> This includes disabling unused services, applying security policies, configuring permissions properly, and more.
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Basic Linux Hardening Practices</h3>
+                <ul>
+                    <li><strong>Update Regularly:</strong> Apply security patches and keep all software up to date.</li> <br>
+                    <li><strong>Disable Unused Services:</strong> Turn off services that are not needed to reduce attack surface.</li> <br>
+                    <li><strong>Use Firewalls:</strong> Configure `iptables` or `ufw` to limit unnecessary inbound/outbound connections.</li> <br>
+                    <li><strong>Configure Permissions:</strong> Use the principle of least privilege and avoid unnecessary `sudo` access.</li> <br>
+                    <li><strong>Audit Logs:</strong> Monitor system logs and use tools like `auditd` for tracking system activity.</li> <br>
+                    <li><strong>SSH Hardening:</strong> Disable root login, use key-based authentication, and change the default port if needed.</li> <br>
+                    <li><strong>Security Modules:</strong> Use tools like SELinux or AppArmor to enforce access controls.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Useful Tools for Linux Hardening</h3>
+                <ul>
+                    <li><strong>Lynis:</strong> Auditing tool for Unix-based systems to check for security issues.</li> <br>
+                    <li><strong>AIDE:</strong> File integrity checker to detect changes to important files.</li> <br>
+                    <li><strong>Fail2ban:</strong> Prevent brute-force login attempts by banning IPs.</li> <br>
+                    <li><strong>Chkrootkit / rkhunter:</strong> Detect rootkits on the system.</li> <br>
+                    <li><strong>Logwatch:</strong> System log analyzer and reporter.</li>
+                </ul>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+                        Securing a Linux system is not a one-time action — it's a continuous process of assessment, adjustment, and monitoring.
+                    </span> A hardened system helps reduce the risk of compromise.
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Learn More</h3>
+                <ul>
+                    <li><a href="https://cisecurity.org/benchmark/linux/" target="_blank" rel="noopener">CIS Linux Benchmarks</a></li>
+                    <li><a href="https://linuxsecurity.expert/tools/" target="_blank" rel="noopener">Linux Security Expert – Tools</a></li>
+                    <li><a href="https://www.sans.org/blog/21-linux-hardening-tips/" target="_blank" rel="noopener">SANS – Linux Hardening Tips</a></li>
+                    <li><a href="https://wiki.archlinux.org/title/Security" target="_blank" rel="noopener">Arch Wiki – Security Guide</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <div style="text-align:center; margin-top: 2rem;">
+            <a href="index.html" style="color: var(--royal); text-decoration: none;">← Back to Articles</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 - TechSec Portal. All rights reserved.
+    </footer>
+</body>
+
+</html>

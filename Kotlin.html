@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kotlin & Android Security - TechSec Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="Articles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Kotlin for Secure Android App Development</h1>
+    </header>
+
+    <main>
+        <section class="container">
+            <article class="card">
+                <img class="hero-image" src="Kotlin1.png" alt="Kotlin Android Security" />
+
+                <h2>Why <span style="background-color: #d0ffd0; padding: 0 6px;">Kotlin</span> is Leading Android Development</h2>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            Kotlin is the preferred language for Android development, known for its safety features, concise syntax, and full Java interoperability.
+          </span> It helps developers build modern, secure apps with fewer bugs and stronger protections against common mobile threats.
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Security Features in Kotlin</h3>
+                <ul>
+                    <li><strong>Null Safety:</strong> Kotlin eliminates the risk of null pointer exceptions (a common source of crashes).</li> <br>
+                    <li><strong>Immutability:</strong> Encourages immutable data models, reducing risks of unintended state changes.</li> <br>
+                    <li><strong>Safe Casting & Smart Types:</strong> Prevents type confusion attacks through strict type enforcement.</li> <br>
+                    <li><strong>Coroutines:</strong> Enables safe, efficient asynchronous code execution without race conditions.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Secure Android Use Cases</h3>
+                <ul>
+                    <li><strong>Banking & Fintech Apps:</strong> Kotlin is used in secure mobile apps for handling transactions, biometric logins, and encrypted communication.</li> <br>
+                    <li><strong>End-to-End Encrypted Messaging:</strong> Kotlin helps build secure messaging with libraries like Signal Protocol and NaCl.</li> <br>
+                    <li><strong>Healthcare Apps:</strong> Used in HIPAA-compliant applications with secure local storage and strict permissions.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Security Best Practices with Kotlin</h3>
+                <ul>
+                    <li><strong>Use EncryptedSharedPreferences:</strong> Store sensitive data securely using Android Jetpack Security APIs.</li> <br>
+                    <li><strong>Apply ProGuard / R8:</strong> Minify, obfuscate, and encrypt your Kotlin app’s bytecode.</li> <br>
+                    <li><strong>Limit Permissions:</strong> Ask only for what the app truly needs — and explain why to the user.</li> <br>
+                    <li><strong>Implement Biometrics:</strong> Leverage FingerprintManager and BiometricPrompt for secure logins.</li>
+                </ul>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            Kotlin makes it easier to write clean, safe, and secure Android apps while complying with modern security and privacy standards.
+          </span>
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Learn More</h3>
+                <ul>
+                    <li><a href="https://developer.android.com/kotlin" target="_blank" rel="noopener">Official Kotlin for Android – Google</a></li>
+                    <li><a href="https://kotlinlang.org/docs/home.html" target="_blank" rel="noopener">Kotlin Language Documentation</a></li>
+                    <li><a href="https://developer.android.com/topic/security/best-practices" target="_blank" rel="noopener">Android Security Best Practices</a></li>
+                    <li><a href="https://owasp.org/www-project-mobile-top-10/" target="_blank" rel="noopener">OWASP Mobile Top 10</a></li>
+                    <li><a href="https://developer.android.com/topic/security/data" target="_blank" rel="noopener">Secure Data Storage in Android</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <div style="text-align:center; margin-top: 2rem;">
+            <a href="index.html" style="color: var(--royal); text-decoration: none;">← Back to Articles</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 - TechSec Portal. All rights reserved.
+    </footer>
+</body>
+
+</html>

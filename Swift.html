@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swift & Mobile Security - TechSec Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="Articles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Swift for Secure iOS/macOS App Development</h1>
+    </header>
+
+    <main>
+        <section class="container">
+            <article class="card">
+                <img class="hero-image" src="Swift.png" alt="Swift Security Development" />
+
+                <h2>Modern Development with <span style="background-color: #d0ffd0; padding: 0 6px;">Swift</span></h2>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            Swift is Apple’s modern programming language for building safe, fast, and expressive applications for iOS, macOS, watchOS, and tvOS.
+          </span> It includes advanced memory safety features, strong typing, and native tools that promote secure development.
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Why Swift is Good for Security</h3>
+                <ul>
+                    <li><strong>Memory Safety:</strong> Swift eliminates entire classes of vulnerabilities like buffer overflows and null pointer dereferencing.</li> <br>
+                    <li><strong>Strong Type System:</strong> Helps prevent input validation errors and logic bugs at compile time.</li> <br>
+                    <li><strong>ARC (Automatic Reference Counting):</strong> Manages memory efficiently, avoiding leaks and use-after-free bugs.</li> <br>
+                    <li><strong>Secure APIs:</strong> Apple frameworks like Keychain, CryptoKit, and App Sandbox are tightly integrated with Swift.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Common Use Cases</h3>
+                <ul>
+                    <li><strong>iOS App Security:</strong> Swift is used to build privacy-first apps using biometric auth, secure storage, and end-to-end encryption.</li> <br>
+                    <li><strong>Mobile Banking & FinTech:</strong> Trusted in industries with strict compliance requirements (e.g. GDPR, PCI-DSS).</li> <br>
+                    <li><strong>Healthcare Apps:</strong> HIPAA-compliant iOS applications using Swift and Apple HealthKit integrations.</li>
+                </ul>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Best Practices for Secure Swift Development</h3>
+                <ul>
+                    <li><strong>Use Secure Enclaves:</strong> Store sensitive data in the Secure Enclave using Keychain APIs.</li> <br>
+                    <li><strong>Enforce HTTPS:</strong> Use App Transport Security (ATS) to require secure connections.</li> <br>
+                    <li><strong>Minimize Permissions:</strong> Use only the permissions the app truly needs (e.g. location, microphone).</li> <br>
+                    <li><strong>Obfuscate Logic:</strong> Protect critical business logic against reverse engineering.</li>
+                </ul>
+
+                <p>
+                    <span style="background-color: #ffffaa; padding: 0 6px;">
+            Apple’s strict App Store review process, paired with Swift’s built-in safety features, helps developers write high-assurance mobile code.
+          </span>
+                </p>
+
+                <h3 style="background-color:#f0f0f0; padding: 5px;">Learn More</h3>
+                <ul>
+                    <li><a href="https://developer.apple.com/swift/" target="_blank" rel="noopener">Official Swift Language Guide – Apple</a></li>
+                    <li><a href="https://developer.apple.com/security/" target="_blank" rel="noopener">Apple Security Documentation</a></li>
+                    <li><a href="https://owasp.org/www-project-mobile-top-10/" target="_blank" rel="noopener">OWASP Mobile Top 10 Risks</a></li>
+                    <li><a href="https://swift.org/" target="_blank" rel="noopener">Swift.org – Open Source Swift</a></li>
+                    <li><a href="https://raywenderlich.com/ios/paths/learn" target="_blank" rel="noopener">RayWenderlich – Secure iOS Development</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <div style="text-align:center; margin-top: 2rem;">
+            <a href="index.html" style="color: var(--royal); text-decoration: none;">← Back to Articles</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 - TechSec Portal. All rights reserved.
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,213 @@
+:root {
+    --byu-blue: #002E5D;
+    --byu-navy: #001A49;
+    --byu-white: #FFFFFF;
+    --byu-light-gray: #F5F5F5;
+    --byu-dark-gray: #333333;
+    --byu-yellow: #FFD600;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #E6F0FA;
+    /* azul clarinho personalizado */
+    color: var(--byu-dark-gray);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--byu-blue);
+    color: var(--byu-white);
+    padding: 2rem 0;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.intro {
+    background-color: var(--byu-white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.university-card {
+    background-color: var(--byu-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.university-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    padding: 1.5rem;
+    color: var(--byu-white);
+}
+
+.byu-provo {
+    background-color: #002E5D;
+}
+
+.byu-idaho {
+    background-color: #C8102E;
+}
+
+.byu-hawaii {
+    background-color: #00843D;
+}
+
+.byu-pathway {
+    background-color: #6A1B9A;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-body h3 {
+    margin-bottom: 1rem;
+    color: var(--byu-blue);
+}
+
+.card-body ul {
+    list-style-type: none;
+}
+
+.card-body li {
+    margin-bottom: 0.8rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.card-body li:before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--byu-blue);
+}
+
+.highlight {
+    font-weight: bold;
+    color: var(--byu-navy);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    background-color: var(--byu-white);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: var(--byu-blue);
+    color: var(--byu-white);
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.conclusion {
+    background-color: var(--byu-white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.conclusion h2 {
+    margin-bottom: 1rem;
+    color: var(--byu-blue);
+}
+
+footer {
+    background-color: var(--byu-navy);
+    color: var(--byu-white);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.university-logo {
+    max-height: 80px;
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+    padding: 10px 0;
+}
+
+.card-header {
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* If you want to maintain the original color headers */
+
+.byu-provo {
+    background-color: #002E5D;
+    color: white;
+}
+
+.byu-idaho {
+    background-color: #003DA6;
+    color: white;
+}
+
+.byu-hawaii {
+    background-color: #c81a1a;
+    color: white;
+}
+
+.byu-pathway {
+    background-color: #512888;
+    color: white;
+}
